@@ -1,6 +1,6 @@
 Hack is a powerful Slack clone that allows users to message others in their workspace, participate in teams, and comment on threads. 
 
-1. Hosting on Heroku(10/29/21 0.5 days)
+#1. Hosting on Heroku(10/29/21 0.5 days)
 
 2. New account creation, login, guest/demo login and styling (10/29 - 10/30, 1.5 days)
 * Users can sign in, sign up, and log out 
