@@ -1,1 +1,1 @@
-Welcome to the Slack- wiki!
+Welcome to the Hack- wiki!
