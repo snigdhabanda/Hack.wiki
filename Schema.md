@@ -46,7 +46,6 @@ updated_at | datetime | not null
 * user_id references users in the channel
 * message_id references messages in the channel
 * admin_id references users who have admin settings in the channel
-* index on [:message_id, :user_id]
 * index on [:message_id, :admin_id]
 
 
