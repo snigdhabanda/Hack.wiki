@@ -49,12 +49,24 @@ column name | data type | details
 * `admin_id` references users who have admin settings in the channel
 * `index on` [:message_id, :admin_id]
 
+### `dms` 
+column name | data type | details
+----------- | --------- | -------
+`id` | integer | not null, primary key
+`user_id` | integer | indexed, foreign_key, not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null 
+
+* `user_id` references users in the dm/multi-person group 
+
 ### `reacts`
 
 column name | data type | details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
 `user_id` | integer | indexed, foreign_key, not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null 
 
 * `user_id` references users who reacted to that message
 
