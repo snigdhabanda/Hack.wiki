@@ -1,10 +1,10 @@
 {
     entities: {
-           3: {
-                id: 3,
-                authorDisplayName: Rob Smith,
-                authorDisplayIcon: picture
-            },
+        3: {
+            id: 3,
+            authorDisplayName: Rob Smith,
+            authorDisplayIcon: picture
+           },
             2: {
                 id: 2,
                 body: "i am responding!",
