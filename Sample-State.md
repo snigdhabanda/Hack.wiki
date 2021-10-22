@@ -1,13 +1,5 @@
 {
-    entities: {
-        messages: {
-           1: {
-                id: 1,
-                body: "i am sending the first message!",
-                authorId: 3,
-                datestamp: 211021,
-                timestamp: 8:47pm,
-                numReplies: 2
+    
 
             },
             2: {
