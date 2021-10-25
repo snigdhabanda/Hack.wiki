@@ -4,11 +4,25 @@
   * SessionForm
 * /signup
   * SessionForm
-* /channels 
-  * ParentMessageIndex
-    *ParentMessageIndexItem 
+* /home 
+  * MessagesIndex
+    * MessagesIndexItem
+  * ChannelsIndex
+    * ChannelsIndexItem
+  * DirectMessagesIndex
+    * DirectMessagesIndexItem
+  * RepliesIndex
+    * RepliesIndexItem
+  * ThreadIndex
+    * ThreadIndexItem
+  * ReactsIndex
+    * ReactsIndexItem
 * /users/:userId
-  *ProfileComponent
+  * ProfileComponent
 * /channels/new
+  * NewRecipientForm
+  * NewMessageForm
 * /directMessage/new
+  * NewRecipientForm
+  * NewMessageForm
     
