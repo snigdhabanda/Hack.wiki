@@ -1,5 +1,14 @@
 {
     entities: {
+users: {
+             3: {
+                 id: 3,
+                 email: user3@gmail.com,
+                 authorDisplayName: Rob Smith,
+                 authorImageUrl: /assets/8239#2848#,
+                 channels: [1, 2, 3, 4],
+                 dms: [1, 2, 3]
+                },
          users: {
              3: {
                  id: 3,
