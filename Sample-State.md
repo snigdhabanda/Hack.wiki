@@ -1,5 +1,5 @@
 {
-entities: {
+    entities: {
         3: {
             id: 3,
             authorDisplayName: Rob Smith,
