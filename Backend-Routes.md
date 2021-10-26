@@ -19,9 +19,12 @@
 
 ### `reacts`
 * `POST /api/reacts` - creates a react on a message
+* `DELETE /api/reacts/:react_id` - deletes a react on a message
 
 ### `channel`
 * `POST /api/channels` - creates a channel 
+* `PATCH /api/channels/:channel_id` - edits a channel 
+* `DELETE /api/channels/:channel_id` - deletes a channel 
 
 ### `dms`
 * `POST /api/dms` - creates a dm 
