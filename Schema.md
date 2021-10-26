@@ -59,6 +59,7 @@ column name | data type | details
 column name | data type | details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
+`image_url` | string | not null
 `message_id` | integer | not null, primary key
 `reactor_id` | integer | indexed, foreign_key, not null
 `created_at` | datetime | not null
