@@ -6,14 +6,7 @@
             authorDisplayIcon: picture
            },
     
-            2: {
-                id: 2,
-                body: "i am responding!",
-                authorId: 25,
-                datestamp: 211021,
-                timestamp: 8:51pm,
-                numReplies: 4
-            },
+            
          },
          users: {
              3: {
@@ -22,7 +15,7 @@
                  authorDisplayName: Rob Smith,
                  authorImageUrl: /assets/8239#2848#,
                  channels: [1, 2, 3, 4],
-                 dms: [1, 2, 3],
+                 dms: [1, 2, 3]
                 },
             25: {
                  id: 25,
@@ -30,30 +23,63 @@
                  authorDisplayName: Patti Marquez,
                  authorDisplayIcon: /assets/93081838428,
                  channels: [5, 6, 7, 8],
-                 dms: [4, 5, 6],
+                 dms: [4, 5, 6]
                 },
          },
          channels: {
+            1: {
+                 id: 1,
+                 name: "general",
+                 topic: "all discussions here",
+                 description: "for entire workspace",
+                 messages: [1, 2, 3]
+                },
+             2: {
+                  id: 1,
+                  name: "random",
+                  topic: null,
+                  description: "miscellaneous",
+                  messages: [4, 5, 6]
+                },
+               },
+        dms: {
+                1: {
                     id: 1,
-                    name: "general",
-                    topic: "all discussions here",
-                    description: "for entire workspace",
-                    messages: [1, 2, 3]
+                    messages: [7, 8, 9]
                  },
+                2: {
+                    id: 2,
+                    messages: [10, 11, 12]
+                 },
+              },
          reacts: {
              12: {
                  id: 12,
-                 message_id: 5,
-                 author_id: 10
-                 react: 100Sign (picture)
+                 image_url: 5,
+                 reactor_id: 10
                 },
             20: {
                  id: 20,
-                 message_id: 8,
-                 author_id: 33
-                 react: PenguinSpinning (picture)
+                 image_url: 6,
+                 reactor_id: 20
                 }
             },
+        messages: {
+            1: {
+                id: 1,
+                body: "what are you doing?",
+                parent_message: null,
+                reacts: [12, 20, 1]
+               },
+            }
+            2: {
+                id: 2,
+                body: "i am responding!",
+                parent_message: [1],
+                reacts: [10, 9]
+               },
+            }
+        }
     ui: {
         launchingWorkspace: true/false, 
         sidebar: {
@@ -72,12 +98,10 @@
             }
         },
     errors: {
-         signup: ["Incorrect email/password combination"]
+         signup: ["Incorrect email/password combination"],
          login: ["Incorrect email/password combination"],
+         channelName: ["Already taken"],
         },
-     session: { currentUserId: 3 }
+   session: { currentUserId: 3 }
 }
        
-
-
-         
