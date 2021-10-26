@@ -1,4 +1,4 @@
-
+    {
     entities: {
          users: {
              3: {
@@ -34,7 +34,7 @@
                   messages: [4, 5, 6]
                 }
                },
-        dms: {
+         dms: {
                 1: {
                     id: 1,
                     messages: [7, 8, 9]
@@ -71,7 +71,7 @@
                }
             }
         }
- ui: {
+    ui: {
         launchingWorkspace: true/false, 
         sidebar: {
             channelMessageNotif: true/false,
@@ -79,12 +79,12 @@
             addChannel: true/false,
             addDM: true/false
             },
-        messageBox{
+        messageBox: {
             attachment: true/false,
             react: picture,
             mention: true/false 
             },
-        scroll{
+        scroll: {
             bottomOfPage: true/false
             }
         },
@@ -93,6 +93,7 @@
          login: ["Incorrect email/password combination"],
          channelName: ["Already taken"],
         },
-   session: { currentUserId: 3 }
-}
-       
+    session: { currentUserId: 3 }
+    }
+  
+ 
