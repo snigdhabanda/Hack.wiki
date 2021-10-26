@@ -5,24 +5,24 @@
 * `/signup`
   * `SessionForm`
 * `/home` 
-  * `MessagesIndex`
-    * `MessagesIndexItem`
-  * `ChannelsIndex`
-    * `ChannelsIndexItem`
   * `DirectMessagesIndex`
     * `DirectMessagesIndexItem`
-  * `RepliesIndex`
-    * `RepliesIndexItem`
-  * `ThreadIndex`
-    * `ThreadIndexItem`
-  * `ReactsIndex`
-    * `ReactsIndexItem`
-* `/users/:userId`
-  * `ProfileComponent`
-* `/channels/new`
-  * `NewRecipientForm`
   * `NewMessageForm`
-* `/directMessage/new`
-  * `NewRecipientForm`
-  * `NewMessageForm`
+  * `DirectMessageComponent`
+  * `NewChannelForm`
+    * `AddPeopleForm`
+  * `ChannelsIndex`
+    * `ChannelsIndexItem`
+  * `ChannelComponent`
+    * `EditChannelForm`
+  * `MessageComponent`
+    * `RepliesIndex`
+       * `RepliesIndexItem`
+    * `ReactsComponent`
+  * `SettingsComponent`
+    * `StatusComponent`
+       * `SetStatusForm`
+    * `ProfileComponent`
+       * `EditProfileForm`
+    * `NotifsComponent`
     
