@@ -6,6 +6,7 @@ column name | data type | details
 ----------- | --------- | -------
 `id` | integer | not null, primary key 
 `email` | string | not null, indexed, unique
+`image_url` | string | not null
 `display_name` | string | not null, indexed
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique 
@@ -33,18 +34,25 @@ column name | data type | details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
 `channel_name` | string | indexed, unique, not null 
-`admin_id` | integer | indexed, foreign_key, not null 
+`topic` | string |  
+`description` | string |
+`creator_id`| integer | not null, foreign key
+`member_id` | integer | not null, foreign key, indexed 
 `created_at` | datetime | not null
 `updated_at` | datetime | not null 
 
-* `admin_id` references users who have admin settings in the channel
+* `creator_id` references users who created the channel and can rename or delete a channel
+* `member_id` references users in the channel without the above permissions
 
 ### `dms` 
 column name | data type | details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
+`sender_id` | integer | not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null 
+
+* `sender_id` references users in the channel who can message back and forth
 
 ### `reacts`
 
