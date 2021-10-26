@@ -33,7 +33,7 @@ column name | data type | details
 column name | data type | details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
-`channel_name` | string | indexed, unique, not null 
+`name` | string | indexed, unique, not null 
 `topic` | string |  
 `description` | string |
 `creator_id`| integer | not null, foreign key
