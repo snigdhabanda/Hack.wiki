@@ -59,11 +59,13 @@ column name | data type | details
 column name | data type | details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
+`message_id` | integer | not null, primary key
 `reactor_id` | integer | indexed, foreign_key, not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null 
 
 * `reactor_id` references users who reacted to that message
+* `message_id` references the message with emojis 
 
 ### `message_properties` 
 
@@ -73,7 +75,6 @@ column name | data type | details
 `author_id` | integer | not null, indexed, foreign key
 `channel_id`| integer | indexed, foreign key
 `dm_id` | integer | indexed, foreign key 
-`react_id` | integer | foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null 
 
@@ -81,5 +82,4 @@ column name | data type | details
 * `author_id` references the author of the message
 * `channel_id` references the channel the messages belong to
 * `dm_id` references the direct message or group message for the message
-* `react_id` references the emojis created by users
  
