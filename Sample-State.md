@@ -5,17 +5,13 @@
                  id: 3,
                  email: user3@gmail.com,
                  authorDisplayName: Rob Smith,
-                 authorImageUrl: /assets/8239#2848#,
-                 channels: [1, 2, 3, 4],
-                 dms: [1, 2, 3]
+                 authorImageUrl: /assets/8239#2848#
                 },
             25: {
                  id: 25,
                  email: user25@gmail.com,
                  authorDisplayName: Patti Marquez,
                  authorDisplayIcon: /assets/93081838428,
-                 channels: [5, 6, 7, 8],
-                 dms: [4, 5, 6]
                 }
               },
          channels: {
