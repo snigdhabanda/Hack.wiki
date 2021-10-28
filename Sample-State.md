@@ -5,7 +5,7 @@
                  id: 3,
                  email: user3@gmail.com,
                  authorDisplayName: Rob Smith,
-                 authorImageUrl: /assets/8239#2848#
+                 authorDisplayIcon: /assets/8239#2848#
                 },
             25: {
                  id: 25,
@@ -19,15 +19,13 @@
                  id: 1,
                  name: "general",
                  topic: "all discussions here",
-                 description: "for entire workspace",
-                 messages: [1, 2, 3]
+                 description: "for entire workspace"
                 },
              2: {
-                  id: 1,
+                  id: 2,
                   name: "random",
                   topic: null,
-                  description: "miscellaneous",
-                  messages: [4, 5, 6]
+                  description: "miscellaneous"
                 }
                },
          dms: {
