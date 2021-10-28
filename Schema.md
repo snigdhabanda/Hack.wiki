@@ -16,7 +16,7 @@ column name | data type | details
 * index on `email`, unique: true
 * index on `display_name`
 
-### ** `messages`**
+### **`messages`**
 
 column name | data type | details
 ----------- | --------- | -------
@@ -34,7 +34,7 @@ column name | data type | details
 * `channel_id` references the channel the messages belong to
 * `dm_id` references the direct message or group message for the message
 
-### ** `channels` **
+### **`channels`**
 
 column name | data type | details
 ----------- | --------- | -------
@@ -50,7 +50,7 @@ column name | data type | details
 * `creator_id` references users who created the channel and can rename or delete a channel
 * `member_id` references users in the channel without the above permissions
 
-### ** `dms` **
+### **`dms`**
 
 column name | data type | details
 ----------- | --------- | -------
@@ -61,7 +61,7 @@ column name | data type | details
 
 * `member_id` references users (2 or more) in the channel who can message back and forth
 
-### ** `reacts` **
+### **`reacts`**
 
 column name | data type | details
 ----------- | --------- | -------
